@@ -7,3 +7,9 @@ This demo uses callbacks to interact with the database
 
 You can create and populate the table using workbench or write and run the SQL statements provided
 
+## Endpoints
+**GET /people** get everyone from the person table
+A query filter can be applied using **?lastName=**. lastName is case sensitive
+
+**GET /person/:id** to get a specific person by their id
+
